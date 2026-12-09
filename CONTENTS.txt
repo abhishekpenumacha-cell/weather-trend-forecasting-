@@ -1,0 +1,4 @@
+Weather Trend Forecasting project package
+
+Included: existing notebook, README, revised project requirements, requirements.txt, supplied PDF report, 21 chart images extracted from the PDF, dataset instructions, and model evaluation notes.
+Not included: the raw Kaggle CSV (download separately; see data/README.md).

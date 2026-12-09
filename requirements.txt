@@ -1,0 +1,13 @@
+# Core data analysis
+numpy
+pandas
+matplotlib
+scipy
+
+# Machine learning and explainability
+scikit-learn
+shap
+
+# Notebook environment and display utilities
+ipython
+notebook

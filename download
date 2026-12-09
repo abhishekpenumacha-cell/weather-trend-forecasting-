@@ -1,0 +1,16 @@
+# Raw source data
+GlobalWeatherRepository.csv
+*.csv
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
