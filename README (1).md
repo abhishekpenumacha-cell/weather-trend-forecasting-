@@ -111,29 +111,7 @@ The notebook includes a direct seven-day experiment using eight start dates and 
 
 **Report coverage note:** the notebook contains a continent-level comparison in its later EDA section. The supplied PDF report predates that notebook addition and still lists continent comparison as not included. The notebook is the source for that additional analysis.
 
-## Repository structure
 
-```text
-Weather_Trend_Forecasting/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   └── README.md
-├── notebooks/
-│   └── weather_trend_forecasting.ipynb
-├── reports/
-│   ├── weather_forecasting_report.pdf
-│   └── figures/
-│       ├── 01_top_15_warmest_locations.png
-│       ├── ...
-│       └── 21_last_fold_actual_vs_predicted_and_errors.png
-└── docs/
-    ├── PROJECT_REQUIREMENTS.md
-    └── MODEL_EVALUATION.md
-```
-
-The 21 standalone chart images in `reports/figures/` are extracted from the supplied PDF report. The same charts also appear in the PDF and notebook outputs.
 
 ## How to run the notebook
 
