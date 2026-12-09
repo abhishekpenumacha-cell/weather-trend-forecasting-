@@ -155,12 +155,6 @@ The 21 standalone chart images in `reports/figures/` are extracted from the supp
 
 The notebook uses fixed random seeds where applicable. Package versions were not recorded in the original working environment, so dependencies are listed without version pins.
 
-## Project files
-
-- [Technical report](reports/weather_forecasting_report.pdf)
-- [Project requirements](docs/PROJECT_REQUIREMENTS.md)
-- [Model evaluation notes](docs/MODEL_EVALUATION.md)
-- [Dataset instructions](data/README.md)
 
 ## Conclusion
 
